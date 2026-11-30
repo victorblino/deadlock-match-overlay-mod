@@ -1,0 +1,45 @@
+/* Sits just above the game's own "MATCH: <id>" line and copies its look (citadel_hud_and_db_overlay.css). */
+#DlmoStatus
+{
+	horizontal-align: right;
+	vertical-align: bottom;
+	margin: 0px 10px 38px 0px;
+	flow-children: right;
+	visibility: collapse;
+}
+
+#DlmoStatus.DlmoShown
+{
+	visibility: visible;
+}
+
+#DlmoDot
+{
+	width: 6px;
+	height: 6px;
+	margin-right: 5px;
+	border-radius: 3px;
+	vertical-align: center;
+	background-color: #FFC97Aaa;
+	transition-property: background-color;
+	transition-duration: 0.3s;
+}
+
+.DlmoOk #DlmoDot
+{
+	background-color: #69e799aa;
+}
+
+.DlmoFailed #DlmoDot
+{
+	background-color: #FF8A66aa;
+}
+
+#DlmoLabel
+{
+	font-family: sans;
+	font-weight: semi-bold;
+	font-size: 12px;
+	color: #ffffff30;
+	text-shadow: 1px 1px 1px black;
+}
